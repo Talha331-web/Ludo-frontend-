@@ -1,0 +1,96 @@
+body {
+    text-align: center;
+    background: #60789c;
+    font-family: sans-serif;
+}
+
+.ludo-table {
+    border-collapse: collapse;
+    margin: 30px auto;
+    background: #fff;
+    border: 2px solid #000;
+}
+
+.cell {
+    width: 30px;
+    height: 30px;
+    border: 1px solid #555;
+    box-sizing: border-box;
+}
+
+.home {
+    border: 1px solid #000;
+}
+
+
+.red-home, .safe-red, .red-stop { background: #ff4d4d; }
+.green-home, .safe-green, .green-stop { background: #4dff4d; }
+.blue-home, .safe-blue, .blue-stop { background: #1a1c8d; }
+.yellow-home, .safe-yellow, .yellow-stop { background: #ffff4d; }
+
+.white-base {
+    width: 100px;
+    height: 100px;
+    background: white;
+    margin: auto;
+    border-radius: 8px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    place-items: center;
+    padding: 10px;
+}
+
+.goti {
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    border: 2px solid #333;
+}
+.red-goti { background: red; }
+.green-goti { background: #00ff00; }
+.blue-goti { background: #1a1c8d; } 
+.yellow-goti { background: yellow; }
+
+
+.center-main {
+    padding: 0;
+    width: 90px;
+    height: 90px;
+    position: relative;
+    overflow: hidden;
+}
+
+.triangle-container {
+    width: 90px;
+    height: 90px;
+    position: relative;
+}
+
+.tri {
+    position: absolute;
+    width: 0; 
+    height: 0;
+    border-style: solid;
+}
+
+.tri-red { 
+    border-width: 45px  45px 45px; 
+    border-color: transparent transparent transparent #ff4d4d; 
+    left: 0; top: 0;
+}
+.tri-green { 
+    border-width: 45px 45px  45px; 
+    border-color: #4dff4d transparent transparent transparent; 
+    top: 0; left: 0;
+}
+.tri-yellow { 
+    border-width: 45px 45px 45px ; 
+    border-color: transparent #ffff4d transparent transparent; 
+    right: 0; top: 0;
+}
+.tri-blue { 
+    border-width: 45px 45px 45px ; 
+    border-color: transparent transparent #1a1c8d transparent; 
+    bottom: 0; left: 0;
+}
+
